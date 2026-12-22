@@ -1,7 +1,7 @@
 {
  "meta": {
   "version_contrato": "1.4.0",
-  "generado": "2026-12-21T22:38:25+00:00",
+  "generado": "2026-12-22T22:31:06+00:00",
   "periodo": {
    "desde": "2023-08-17",
    "hasta": "2026-09-30"
@@ -9,7 +9,7 @@
   "recuentos": {
    "votaciones": 2175,
    "promesas": 9867,
-   "veredictos": 179
+   "veredictos": 183
   },
   "temas": [
    "Vivienda",
@@ -988,7 +988,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion011/20231212/VOT_20231212230015.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/12/2023",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-22-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -2471,7 +2471,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion015/20240110/VOT_20240111114807.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/01/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-2-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758",
    "mezcla": {
     "motivo": "Esta norma también toca asuntos que no anuncia su título: régimen local; función pública; mecenazgo. El voto puede deberse a esa otra parte."
@@ -2676,7 +2676,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion015/20240110/VOT_20240111114807.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/01/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-3-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -2877,7 +2877,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion015/20240110/VOT_20240111114807.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/01/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-32-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -5563,7 +5563,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion023/20240222/VOT_20240222110726.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/02/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-1-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -5776,7 +5776,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion024/20240227/VOT_20240227205806.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=27/02/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-38-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -7196,7 +7196,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion027/20240312/VOT_20240312204245.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/03/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-14-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -10884,7 +10884,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion029/20240314/VOT_20240314123708.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=14/03/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-5-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-11613",
    "mezcla": null
   },
@@ -20898,7 +20898,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion041/20240528/VOT_20240528203931.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/05/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-61-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -25161,7 +25161,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion046/20240613/VOT_20240613125212.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-13-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -26861,7 +26861,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion049/20240620/VOT_20240620132723.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=20/06/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-27-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-10235",
    "mezcla": null
   },
@@ -27003,7 +27003,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion049/20240620/VOT_20240620132723.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=20/06/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-28-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-11373",
    "mezcla": null
   },
@@ -27145,7 +27145,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion049/20240620/VOT_20240620132723.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=20/06/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-41-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -27216,7 +27216,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion049/20240620/VOT_20240620132723.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=20/06/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-68-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -27287,7 +27287,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion049/20240620/VOT_20240620132723.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=20/06/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-82-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -27354,7 +27354,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion050/20240625/VOT_20240625212156.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-74-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -30624,7 +30624,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion052/20240627/VOT_20240627130332.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=27/06/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-10-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-15937",
    "mezcla": {
     "motivo": "Esta norma también toca asuntos que no anuncia su título: el endeudamiento de ADIF-Alta Velocidad y RENFE-Operadora; la Ley de Seguridad Aérea; la Ley de Puertos del Estado y de la Marina Mercante; la Ley del Sector Ferroviario. El voto puede deberse a esa otra parte."
@@ -31596,7 +31596,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion054/20240711/VOT_20240711150619.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/07/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-130-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -31655,7 +31655,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion054/20240711/VOT_20240711150619.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/07/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-130-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -36335,7 +36335,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion056/20240723/VOT_20240723221625.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=23/07/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-14-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-23271",
    "mezcla": null
   },
@@ -36406,7 +36406,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion056/20240723/VOT_20240723221625.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=23/07/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-15-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-23272",
    "mezcla": {
     "motivo": "Esta norma también toca asuntos que no anuncia su título: la carrera militar. El voto puede deberse a esa otra parte."
@@ -37272,7 +37272,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion057/20240910/VOT_20240910210834.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/09/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-66-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -38861,7 +38861,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion061/20240924/VOT_20240924203508.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=24/09/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-2-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -38932,7 +38932,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion061/20240924/VOT_20240924203508.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=24/09/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-80-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -39358,7 +39358,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion063/20240926/VOT_20240926161650.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=26/09/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-9-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -41326,7 +41326,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion067/20241015/VOT_20241015205430.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=15/10/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-25-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -42533,7 +42533,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion069/20241022/VOT_20241022211821.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/10/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-33-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -44935,7 +44935,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion073/20241030/VOT_20241030123349.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=30/10/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-37-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -48256,7 +48256,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion077/20241119/VOT_20241119211706.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/11/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-147-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -52635,7 +52635,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion079/20241121/VOT_20241121173754.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=21/11/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-39-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22928",
    "mezcla": null
   },
@@ -52850,7 +52850,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion079/20241121/VOT_20241121173754.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=21/11/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-18-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -52992,7 +52992,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion079/20241121/VOT_20241121173754.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=21/11/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-30-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -53063,7 +53063,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion080/20241126/VOT_20241126173406.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=26/11/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-120-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -54341,7 +54341,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion082/20241128/VOT_20241128143701.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/11/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-141-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -55051,7 +55051,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion085/20241212/VOT_20241212130535.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/12/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-148-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -55122,7 +55122,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion085/20241212/VOT_20241212130535.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/12/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-148-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -55193,7 +55193,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion085/20241212/VOT_20241212130535.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/12/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-42-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-23422",
    "mezcla": null
   },
@@ -55619,7 +55619,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion086/20241217/VOT_20241217205718.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=17/12/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-149-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -59027,7 +59027,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion088/20241219/VOT_20241219162659.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/12/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-4-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -59098,7 +59098,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion088/20241219/VOT_20241219162659.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/12/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-4-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -59169,7 +59169,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion088/20241219/VOT_20241219162659.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/12/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-4-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -59240,7 +59240,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion088/20241219/VOT_20241219162659.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/12/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-4-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -59311,7 +59311,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion088/20241219/VOT_20241219162659.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/12/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-4-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -59382,7 +59382,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion088/20241219/VOT_20241219162659.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/12/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-4-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -61725,7 +61725,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion088/20241219/VOT_20241219162659.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/12/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-44-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24840",
    "mezcla": null
   },
@@ -61867,7 +61867,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion088/20241219/VOT_20241219162659.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/12/2024",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-16-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -63461,7 +63461,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion089/20250122/VOT_20250122154424.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/01/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-45-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -63625,7 +63625,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion090/20250211/VOT_20250211202646.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/02/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-150-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -64548,7 +64548,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion091/20250212/VOT_20250212154035.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/02/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-47-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-1560",
    "mezcla": {
     "motivo": "Esta norma también toca asuntos que no anuncia su título: la Ley de Memoria Democrática y restitución de bienes a partidos políticos; la Ley de Vivienda y avales para alquiler; el bono social eléctrico y garantía de suministro de agua y energía; la erupción volcánica de La Palma (medidas de empleo y Seguridad Social) y 1 más. El voto puede deberse a esa otra parte."
@@ -65096,7 +65096,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion092/20250218/VOT_20250218194303.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/02/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-47-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -67943,7 +67943,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion096/20250311/VOT_20250311203731.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/03/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-152-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -69008,7 +69008,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion098/20250313/VOT_20250313133849.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/03/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-36-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -70913,7 +70913,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion101/20250320/VOT_20250320125659.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=20/03/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-7-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -74242,7 +74242,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion102/20250325/VOT_20250325212229.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/03/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-46-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -76443,7 +76443,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion106/20250410/VOT_20250410155135.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/04/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-56-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -76585,7 +76585,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion106/20250410/VOT_20250410155135.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/04/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-55-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -77082,7 +77082,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion107/20250506/VOT_20250506211450.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=06/05/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-162-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -77153,7 +77153,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion107/20250506/VOT_20250506211450.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=06/05/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-188-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -78147,7 +78147,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion109/20250508/VOT_20250508130736.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=08/05/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-20-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -78218,7 +78218,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion109/20250508/VOT_20250508130736.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=08/05/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-57-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-7093",
    "mezcla": {
     "motivo": "Esta norma también toca asuntos que no anuncia su título: suspensión de causa de disolución por pérdidas en sociedades. El voto puede deberse a esa otra parte."
@@ -80892,7 +80892,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion116/20250610/VOT_20250610202445.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/06/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-207-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -82383,7 +82383,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion119/20250617/VOT_20250617203249.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=17/06/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-187-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -83022,7 +83022,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion121/20250619/VOT_20250619120736.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/06/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-162-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -83235,7 +83235,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion122/20250624/VOT_20250624202322.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=24/06/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-240-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -84087,7 +84087,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion124/20250626/VOT_20250626120526.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=26/06/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-62-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -85906,7 +85906,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion128/20250722/VOT_20250722200811.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/07/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-67-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -86131,7 +86131,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion128/20250722/VOT_20250722200811.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/07/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-68-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -86431,7 +86431,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion129/20250909/VOT_20250909221757.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=09/09/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-69-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -87181,7 +87181,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion130/20250910/VOT_20250910213531.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/09/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-52-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -87406,7 +87406,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion131/20250916/VOT_20250916211203.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=16/09/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-224-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -90473,7 +90473,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion135/20251007/VOT_20251007214327.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=07/10/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-357-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -96994,7 +96994,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion136/20251008/VOT_20251008195215.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=08/10/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-9-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -97069,7 +97069,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion136/20251008/VOT_20251008195215.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=08/10/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-70-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -99240,7 +99240,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion136/20251008/VOT_20251008195215.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=08/10/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-9-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-24545",
    "mezcla": null
   },
@@ -100811,7 +100811,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion139/20251016/VOT_20251016123445.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=16/10/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-60-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -104079,7 +104079,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion144/20251111/VOT_20251111210354.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/11/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-242-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -108875,7 +108875,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion146/20251113/VOT_20251113131220.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/11/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-12-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-26698",
    "mezcla": null
   },
@@ -112846,7 +112846,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion147/20251118/VOT_20251118204737.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/11/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-201-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -113367,7 +113367,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion148/20251119/VOT_20251119145814.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/11/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-76-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -114638,7 +114638,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion151/20251127/VOT_20251127124046.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=27/11/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-78-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -114863,7 +114863,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion152/20251209/VOT_20251209205648.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=09/12/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-165-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -115763,7 +115763,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion154/20251211/VOT_20251211175042.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/12/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-80-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -115913,7 +115913,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion154/20251211/VOT_20251211175042.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/12/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-81-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -116063,7 +116063,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion154/20251211/VOT_20251211175042.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/12/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-82-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -116888,7 +116888,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion154/20251211/VOT_20251211175042.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/12/2025",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-64-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -117488,7 +117488,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion156/20260127/VOT_20260127153132.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=27/01/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-84-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -122280,7 +122280,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion164/20260226/VOT_20260226153356.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=26/02/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-85-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -122505,7 +122505,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion164/20260226/VOT_20260226153356.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=26/02/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-86-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-2548",
    "mezcla": {
     "motivo": "El propio título dice que la norma mezcla varios asuntos: el voto puede deberse a otra parte."
@@ -122880,7 +122880,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion165/20260317/VOT_20260317205746.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=17/03/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-294-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -123330,7 +123330,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion166/20260318/VOT_20260318175322.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/03/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-89-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3810",
    "mezcla": {
     "motivo": "Esta norma también toca asuntos que no anuncia su título: el IRPF y el salario mínimo interprofesional; el destino del superávit presupuestario de las comunidades autónomas; la financiación del Fondo de Financiación a Entidades Locales; las reglas fiscales y los planes económico-financieros de las entidades locales. El voto puede deberse a esa otra parte."
@@ -127822,7 +127822,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion169/20260326/VOT_20260326165020.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=26/03/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-90-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-5060",
    "mezcla": {
     "motivo": "Esta norma también toca asuntos que no anuncia su título: el IRPF; el Impuesto sobre Sociedades; el Impuesto sobre la Renta de no Residentes; el Impuesto sobre el Patrimonio y 1 más. El voto puede deberse a esa otra parte."
@@ -128801,7 +128801,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion170/20260326/VOT_20260326165352.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=26/03/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-91-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-6544",
    "mezcla": {
     "motivo": "Esta norma también toca asuntos que no anuncia su título: el Impuesto sobre la Renta de las Personas Físicas; el Impuesto sobre Actividades Económicas; las Haciendas Locales; la Ley de Sociedades de Capital (causa de disolución por pérdidas) y 11 más. El voto puede deberse a esa otra parte."
@@ -132760,7 +132760,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion177/20260430/VOT_20260430125138.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=30/04/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-94-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-8283",
    "mezcla": {
     "motivo": "Esta norma también toca asuntos que no anuncia su título: el Plan Integral de Respuesta a la Crisis en Oriente Medio. El voto puede deberse a esa otra parte."
@@ -133964,7 +133964,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion180/20260520/VOT_20260520142318.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=20/05/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-96-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-9286",
    "mezcla": {
     "motivo": "Esta norma también toca asuntos que no anuncia su título: régimen de endeudamiento autonómico; gestión de fondos en servicios del exterior; modificación del Plan Integral de Respuesta a la Crisis en Oriente Medio. El voto puede deberse a esa otra parte."
@@ -135168,7 +135168,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion183/20260528/VOT_20260528125333.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/05/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-98-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-10324",
    "mezcla": null
   },
@@ -138464,7 +138464,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion185/20260611/VOT_20260611145659.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/06/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-162-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -138689,7 +138689,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion186/20260616/VOT_20260616202221.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=16/06/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-320-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -139814,7 +139814,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion188/20260618/VOT_20260618162158.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/06/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-100-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-11397",
    "mezcla": {
     "motivo": "Esta norma también toca asuntos que no anuncia su título: ampliación del plazo de la Ley del Patrimonio Histórico Español para bienes eclesiásticos; modificación de la Ley de garantías y uso racional de los medicamentos y productos sanitarios. El voto puede deberse a esa otra parte."
@@ -139968,7 +139968,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion188/20260618/VOT_20260618162158.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/06/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-101-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-11848",
    "mezcla": {
     "motivo": "Esta norma también toca asuntos que no anuncia su título: devolución de cuotas de telefonía móvil; planes económico-financieros y superávit de entidades locales. El voto puede deberse a esa otra parte."
@@ -140197,7 +140197,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion188/20260618/VOT_20260618162158.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/06/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-26-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -140923,7 +140923,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion189/20260623/VOT_20260623202724.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=23/06/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-87-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -141523,7 +141523,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion191/20260625/VOT_20260625150737.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-57-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -141598,7 +141598,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion191/20260625/VOT_20260625150737.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-57-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -141673,7 +141673,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion191/20260625/VOT_20260625150737.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-57-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -141748,7 +141748,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion191/20260625/VOT_20260625150737.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-57-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -141823,7 +141823,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion191/20260625/VOT_20260625150737.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-57-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -142944,7 +142944,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion191/20260625/VOT_20260625150737.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-103-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12516",
    "mezcla": {
     "motivo": "Esta norma también toca asuntos que no anuncia su título: las medidas de respuesta a la crisis en Oriente Medio. El voto puede deberse a esa otra parte."
@@ -147065,7 +147065,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion192/20260714/VOT_20260714201930.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=14/07/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-105-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -147215,7 +147215,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion192/20260714/VOT_20260714201930.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=14/07/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-64-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -147290,7 +147290,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion192/20260714/VOT_20260714201930.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=14/07/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-19-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -147365,7 +147365,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion192/20260714/VOT_20260714201930.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=14/07/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-19-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -147815,7 +147815,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion193/20260723/VOT_20260723211928.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=23/07/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-108-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-14112",
    "mezcla": {
     "motivo": "Esta norma también toca asuntos que no anuncia su título: la protección de los clientes de las estaciones de servicio; la productividad de las rías gallegas; el enlace eléctrico entre la Península y Ceuta; los puntos de recarga de vehículos eléctricos y 1 más. El voto puede deberse a esa otra parte."
@@ -147969,7 +147969,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion193/20260723/VOT_20260723211928.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=23/07/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-109-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-14113",
    "mezcla": null
   },
@@ -148938,7 +148938,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion195/20260909/VOT_20260909195429.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=09/09/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-114-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -149234,7 +149234,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion196/20260910/VOT_20260910180626.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/09/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-36-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -151997,7 +151997,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion198/20260916/VOT_20260916195335.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=16/09/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-115-1.PDF",
+   "url_bocg": null,
    "url_boe": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-18429",
    "mezcla": null
   },
@@ -155139,7 +155139,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion199/20260922/VOT_20260922205118.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/09/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-297-1-C1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -155960,7 +155960,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion200/20260923/VOT_20260923145110.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=23/09/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-116-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -156185,7 +156185,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion201/20260929/VOT_20260929202711.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=29/09/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-358-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -156935,7 +156935,7 @@
    },
    "url_xml": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion202/20260930/VOT_20260930153631.zip",
    "url_sesion": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=30/09/2026",
-   "url_bocg": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-107-1.PDF",
+   "url_bocg": null,
    "url_boe": null,
    "mezcla": null
   },
@@ -262972,7 +262972,7 @@
    "partido": "PP",
    "voto": "Sí",
    "dividido": false,
-   "nivel": "juzga_tu",
+   "nivel": "veredicto",
    "veredicto": "cumple",
    "revisado_a_mano": false,
    "pendiente_revision": false,
@@ -269167,7 +269167,7 @@
    "partido": "ERC",
    "voto": "Sí",
    "dividido": false,
-   "nivel": "juzga_tu",
+   "nivel": "veredicto",
    "veredicto": "cumple",
    "revisado_a_mano": false,
    "pendiente_revision": false,
@@ -271704,7 +271704,7 @@
    "partido": "PSOE",
    "voto": "Sí",
    "dividido": false,
-   "nivel": "juzga_tu",
+   "nivel": "veredicto",
    "veredicto": "cumple",
    "revisado_a_mano": false,
    "pendiente_revision": false,
@@ -276162,7 +276162,7 @@
    "partido": "PP",
    "voto": "Sí",
    "dividido": false,
-   "nivel": "juzga_tu",
+   "nivel": "veredicto",
    "veredicto": "cumple",
    "revisado_a_mano": false,
    "pendiente_revision": false,
